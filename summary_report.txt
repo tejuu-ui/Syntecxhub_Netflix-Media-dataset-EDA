@@ -1,0 +1,5 @@
+Total Titles: 6234
+Total Movies: 4265
+Total TV Shows: 1969
+Most Common Genre: International Movies
+Year with Most Additions: 2019.0
